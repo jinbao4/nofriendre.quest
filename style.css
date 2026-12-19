@@ -148,10 +148,10 @@ footer {
 .card {
   display: flex;
   flex-direction: column;
-  border: 1px solid var(--line);
+  border: 1px solid #edf0f4;
   border-radius: 20px;
   background: white;
-  box-shadow: 0 6px 24px rgb(24 36 43 / 0.05);
+  box-shadow: 0 2px 6px rgb(110 130 160 / 0.08), 0 16px 40px rgb(110 130 160 / 0.2);
   line-height: 1.35;
   overflow-wrap: anywhere;
 }
