@@ -138,6 +138,9 @@ h2 img {
 }
 
 footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
   margin-top: auto;
   color: var(--quiet);
   font-size: 0.9375rem;
