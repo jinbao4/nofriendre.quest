@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>No random friend requests</title>
+    <meta name="description" content="I can't tell who you are from a username. Just tell me 🙏">
+    <meta name="theme-color" content="#f6f7f9">
+
+    <meta property="og:title" content="No random friend requests">
+    <meta property="og:description" content="I can't tell who you are from a username. Just tell me 🙏">
+    <meta property="og:url" content="https://nofriendre.quest/">
+    <meta property="og:image" content="https://nofriendre.quest/images/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        No random friend
+        <span class="requests">requests<button type="button" class="badge" id="badge" aria-label="Ignore all friend requests">1</button></span>
+      </h1>
+      <p>I can't tell who you are from a username. Just tell me 🙏</p>
+    </header>
+
+    <main>
+      <section>
+        <h2><img src="images/cross.svg" alt=""> Not this</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="images/house.jpg" alt="">
+            <div>
+              <b>House</b>
+              <small>sent you a friend request</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="me"><img class="avatar" src="images/wilson.jpg" alt="Wilson:"><p>hey, do i know you?</p></div>
+            <p class="later">3 days later</p>
+            <div class="them"><img class="avatar" src="images/house.jpg" alt="House:"><p>hey! how's your day going?</p></div>
+            <div class="me"><img class="avatar" src="images/wilson.jpg" alt="Wilson:"><p>good thanks, who's this?</p></div>
+            <div class="them"><img class="avatar" src="images/house.jpg" alt="House:"><p>i'm an artist and my commissions are open, only $60</p></div>
+            <div class="them">
+              <img class="avatar" src="images/house.jpg" alt="House:">
+              <button type="button" class="drawing" id="drawing"><img src="images/drawing.svg" alt="A badly drawn stick figure with a cane"></button>
+            </div>
+            <div class="me"><img class="avatar" src="images/wilson.jpg" alt="Wilson:"><p>i'm good, thanks</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>Three days, and he just wanted to sell me a drawing. If he'd said that at the start, I could've said no on day one.</p>
+          <p>Same goes for:</p>
+          <ul class="bad">
+            <li>"hi"</li>
+            <li>"accept"</li>
+            <li>"we have 2 mutuals"</li>
+            <li>"guess who"</li>
+          </ul>
+          <p><b>Just tell me who you are 😩</b></p>
+        </div>
+      </section>
+
+      <section>
+        <h2><img src="images/check.svg" alt=""> This</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="images/cuddy.jpg" alt="">
+            <div>
+              <b>Cuddy</b>
+              <small>sent you a friend request</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them"><img class="avatar" src="images/cuddy.jpg" alt="Cuddy:"><p>hey it's cuddy from work, this is my new account</p></div>
+            <div class="me"><img class="avatar" src="images/wilson.jpg" alt="Wilson:"><p>oh hey!</p></div>
+            <div class="them"><img class="avatar" src="images/cuddy.jpg" alt="Cuddy:"><p>where's house?</p></div>
+            <div class="me"><img class="avatar" src="images/wilson.jpg" alt="Wilson:"><p>in my office, selling drawings</p></div>
+            <div class="them"><img class="avatar" src="images/cuddy.jpg" alt="Cuddy:"><p>he has a patient waiting</p></div>
+            <div class="me"><img class="avatar" src="images/wilson.jpg" alt="Wilson:"><p>yeah, he's drawing the patient</p></div>
+            <div class="them"><img class="avatar" src="images/cuddy.jpg" alt="Cuddy:"><p>tell him i'm on my way</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>One message, and I know who it is and why they're adding me. We got straight to talking about House.</p>
+          <p>It doesn't have to be fancy:</p>
+          <ul class="good">
+            <li>"hey it's sam, we had chemistry together"</li>
+            <li>"foreman gave me your username"</li>
+            <li>"we met in that one server, you seemed pretty cool"</li>
+            <li>"we played last night, i kept dying"</li>
+          </ul>
+          <p><b>That's all it takes 🎉</b></p>
+        </div>
+      </section>
+
+      <section class="try">
+        <h2><img src="images/pencil.svg" alt=""> Try it out</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="avatar" id="avatar">?</span>
+            <div>
+              <b id="sender">No idea who</b>
+              <small id="status">sent you a friend request</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them" id="sent" hidden><span class="avatar" id="sent-avatar"></span><p id="message"></p></div>
+            <div class="me">
+              <img class="avatar" src="images/wilson.jpg" alt="Wilson:">
+              <p id="reply" role="status">hey, do i know you?</p>
+              <p class="typing" id="typing" aria-hidden="true" hidden><i></i><i></i><i></i></p>
+            </div>
+          </div>
+          <form id="form">
+            <label>
+              Your name
+              <input id="name" placeholder="Sam" autocomplete="off" maxlength="40" required>
+            </label>
+            <label>
+              How we know each other
+              <input id="how" placeholder="we had chemistry together" autocomplete="off" maxlength="90" required>
+            </label>
+            <button>Copy message</button>
+          </form>
+        </div>
+
+        <div class="notes">
+          <p>Say it up front and I can add you whenever I see it, even if you're asleep by then.</p>
+          <p>Can't add a message to the request? Send it right after, or ask a friend we both know to tell me it's you.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>Heavily inspired by <a href="https://www.nohello.net/en/">nohello.net</a></footer>
+
+    <div class="toast" id="toast" role="status"></div>
+  </body>
+</html>
