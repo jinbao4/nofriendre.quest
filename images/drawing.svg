@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="150" viewBox="0 0 240 150" fill="none" stroke="#18242b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M118 22c-13 1-19 11-17 21 2 11 12 16 22 13 10-2 15-12 12-22-2-8-9-13-19-12"/>
-  <path d="M110 36l6 2M128 35l-5 3M112 48c4-4 9-4 13-1"/>
-  <path d="M118 57c2 14-1 26 1 41M119 98c-5 12-11 22-19 33M119 98c7 10 12 21 15 34"/>
-  <path d="M118 70c-10 5-19 10-29 19M118 70c12 4 21 8 31 13"/>
-  <path d="M143 84c1-9 13-9 13 0 1 16-1 32 1 49" stroke="#8a5a33"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="150" viewBox="0 0 240 150" fill="none" stroke="#18242b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M121 17l-7 1-7 4-5 7-1 8 2 8 6 6 8 3 9-1 7-5 4-8v-8l-4-8-6-5-8-3-6 2"/>
+  <path d="M111 31v4M124 30l1 4"/>
+  <path d="M110 43l5 2 6-1 5-3"/>
+  <path d="M117 54l1 12-2 13 1 11-1 9"/>
+  <path d="M90 80l9-4 9-3 9-4 10 5 9 4 10 6"/>
+  <path d="M116 99l-5 12-8 11-6 13-5 1M116 98l8 13 4 12 6 12 6-1"/>
+  <path d="M141 88l1-7 5-4 5 2 2 6-1 14 2 17-1 20"/>
 </svg>
