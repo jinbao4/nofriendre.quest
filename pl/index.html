@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>nofriendre.quest</title>
+    <meta name="description" content="Po samej nazwie użytkownika nie wiem, kim jesteś. Po prostu napisz 🙏">
+    <meta name="theme-color" content="#f6f7f9">
+
+    <meta property="og:title" content="Żadnych losowych zaproszeń do znajomych">
+    <meta property="og:description" content="Po samej nazwie użytkownika nie wiem, kim jesteś. Po prostu napisz 🙏">
+    <meta property="og:url" content="https://nofriendre.quest/pl/">
+    <meta property="og:image" content="https://nofriendre.quest/images/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        Żadnych losowych zaproszeń
+        <span class="do znajomych">do znajomych<button type="button" class="badge" id="badge" aria-label="Ignoruj wszystkie zaproszenia">1</button></span>
+      </h1>
+      <p>Po samej nazwie użytkownika nie wiem, kim jesteś. Po prostu napisz 🙏</p>
+    </header>
+
+    <main>
+      <section>
+        <h2><img src="../images/cross.svg" alt=""> Nie tak</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="../images/house.jpg" alt="">
+            <div>
+              <b>House</b>
+              <small>wysyła ci zaproszenie do znajomych</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>hej, znamy się?</p></div>
+            <p class="later">3 dni później</p>
+            <div class="them"><img class="avatar" src="../images/house.jpg" alt="House:"><p>hej! jak mija dzień?</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>dobrze, dzięki, a kto pisze?</p></div>
+            <div class="them"><img class="avatar" src="../images/house.jpg" alt="House:"><p>rysuję i przyjmuję zamówienia, tylko $60</p></div>
+            <div class="them">
+              <img class="avatar" src="../images/house.jpg" alt="House:">
+              <button type="button" class="drawing" id="drawing"><img src="../images/drawing.svg" alt="Kiepsko narysowany patyczak z laską"></button>
+            </div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>nie, dzięki</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>Trzy dni, a on chciał tylko sprzedać mi rysunek. Gdyby napisał to od razu, odmówiłbym pierwszego dnia.</p>
+          <p>To samo dotyczy:</p>
+          <ul class="bad">
+            <li>"cześć"</li>
+            <li>"przyjmij"</li>
+            <li>"mamy 2 wspólnych znajomych"</li>
+            <li>"zgadnij kto"</li>
+          </ul>
+          <p><b>Po prostu napisz, kim jesteś 😩</b></p>
+        </div>
+      </section>
+
+      <section>
+        <h2><img src="../images/check.svg" alt=""> Tak</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="../images/cuddy.jpg" alt="">
+            <div>
+              <b>Cuddy</b>
+              <small>wysyła ci zaproszenie do znajomych</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>hej, tu cuddy z pracy, to moje nowe konto</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>o, hej!</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>gdzie jest house?</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>u mnie w gabinecie, sprzedaje rysunki</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>pacjent na niego czeka</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>no, właśnie rysuje pacjenta</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>powiedz mu, że już idę</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>Jedna wiadomość i wiem, kto to jest i po co mnie dodaje. Od razu przeszliśmy do rozmowy o Housie.</p>
+          <p>Nie musi być nic wymyślnego:</p>
+          <ul class="good">
+            <li>"hej, tu sam, razem chodziliśmy na chemię"</li>
+            <li>"foreman dał mi twój nick"</li>
+            <li>"poznaliśmy się na tamtym serwerze, wydajesz się spoko"</li>
+            <li>"graliśmy wczoraj, ciągle ginąłem"</li>
+          </ul>
+          <p><b>Tyle wystarczy 🎉</b></p>
+        </div>
+      </section>
+
+      <section class="try">
+        <h2><img src="../images/pencil.svg" alt=""> Wypróbuj</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="avatar" id="avatar">?</span>
+            <div>
+              <b id="sender">Nie wiadomo kto</b>
+              <small id="status">wysyła ci zaproszenie do znajomych</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them" id="sent" hidden><span class="avatar" id="sent-avatar"></span><p id="message"></p></div>
+            <div class="me">
+              <img class="avatar" src="../images/wilson.jpg" alt="Wilson:">
+              <p id="reply" role="status">hej, znamy się?</p>
+              <p class="typing" id="typing" aria-hidden="true" hidden><i></i><i></i><i></i></p>
+            </div>
+          </div>
+          <form id="form">
+            <label>
+              Twoje imię
+              <input id="name" placeholder="Sam" autocomplete="off" maxlength="40" required>
+            </label>
+            <label>
+              Skąd się znamy
+              <input id="how" placeholder="razem chodziliśmy na chemię" autocomplete="off" maxlength="90" required>
+            </label>
+            <button>Kopiuj wiadomość</button>
+          </form>
+        </div>
+
+        <div class="notes">
+          <p>Napisz to od razu, a dodam cię, gdy tylko zobaczę, nawet jeśli już będziesz spać.</p>
+          <p>Nie możesz dołączyć wiadomości do zaproszenia? Wyślij ją zaraz potem albo poproś wspólnego znajomego, żeby powiedział, że to ty.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <nav class="languages" aria-label="Language">
+        <a href="../" lang="en" hreflang="en">English</a>
+        <a href="../sv/" lang="sv" hreflang="sv">Svenska</a>
+        <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
+        <a href="../fi/" lang="fi" hreflang="fi">Suomi</a>
+        <a href="../pl/" lang="pl" hreflang="pl" aria-current="page">Polski</a>
+        <a href="../cy/" lang="cy" hreflang="cy">Cymraeg</a>
+        <a href="../ga/" lang="ga" hreflang="ga">Gaeilge</a>
+      </nav>
+      <span>Mocno zainspirowane przez <a href="https://www.nohello.net/en/">nohello.net</a></span>
+      <a href="https://github.com/jinbao4/nofriendre.quest">GitHub</a>
+    </footer>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script type="application/json" id="strings">
+{
+  "friends": "jesteście już znajomymi",
+  "itsMe": "hej, tu {name}",
+  "both": "o, hej {name}, co słychać?",
+  "nameOnly": "hej, a skąd się znamy?",
+  "howOnly": "ok, ale kto to?",
+  "copied": "Skopiowano, teraz wyślij 👋",
+  "failed": "Nie udało się skopiować. Tekst jest zaznaczony, skopiuj go ręcznie",
+  "ignoredOne": "Zignorowane zaproszenia: {n}",
+  "ignored": "Zignorowane zaproszenia: {n}",
+  "p1": "To będzie $60",
+  "p2": "Laska za dodatkowe $20",
+  "p3": "House mówi: zwrotów nie ma",
+  "p4": "Już $140"
+}
+    </script>
+  </body>
+</html>

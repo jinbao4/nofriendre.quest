@@ -139,11 +139,28 @@ h2 img {
 
 footer {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 16px;
   margin-top: auto;
   color: var(--quiet);
   font-size: 0.9375rem;
+}
+
+.languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  width: 100%;
+}
+
+.languages [aria-current] {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+:root:not(:lang(en)) h1 {
+  font-size: clamp(2rem, 6.4vw, 4rem);
 }
 
 /* Cards */

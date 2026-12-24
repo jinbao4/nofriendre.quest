@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>nofriendre.quest</title>
+    <meta name="description" content="Jag kan inte veta vem du är utifrån ett användarnamn. Säg det bara 🙏">
+    <meta name="theme-color" content="#f6f7f9">
+
+    <meta property="og:title" content="Inga slumpmässiga vänförfrågningar">
+    <meta property="og:description" content="Jag kan inte veta vem du är utifrån ett användarnamn. Säg det bara 🙏">
+    <meta property="og:url" content="https://nofriendre.quest/sv/">
+    <meta property="og:image" content="https://nofriendre.quest/images/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        Inga slumpmässiga
+        <span class="vänförfrågningar">vänförfrågningar<button type="button" class="badge" id="badge" aria-label="Ignorera alla vänförfrågningar">1</button></span>
+      </h1>
+      <p>Jag kan inte veta vem du är utifrån ett användarnamn. Säg det bara 🙏</p>
+    </header>
+
+    <main>
+      <section>
+        <h2><img src="../images/cross.svg" alt=""> Inte så här</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="../images/house.jpg" alt="">
+            <div>
+              <b>House</b>
+              <small>har skickat en vänförfrågan</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>hej, känner jag dig?</p></div>
+            <p class="later">3 dagar senare</p>
+            <div class="them"><img class="avatar" src="../images/house.jpg" alt="House:"><p>hej! hur är din dag?</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>bra tack, vem är det här?</p></div>
+            <div class="them"><img class="avatar" src="../images/house.jpg" alt="House:"><p>jag är konstnär och tar emot beställningar, bara $60</p></div>
+            <div class="them">
+              <img class="avatar" src="../images/house.jpg" alt="House:">
+              <button type="button" class="drawing" id="drawing"><img src="../images/drawing.svg" alt="En dåligt ritad streckgubbe med käpp"></button>
+            </div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>det är bra, tack</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>Tre dagar, och han ville bara sälja en teckning. Hade han sagt det direkt kunde jag ha sagt nej första dagen.</p>
+          <p>Samma sak gäller:</p>
+          <ul class="bad">
+            <li>"hej"</li>
+            <li>"acceptera"</li>
+            <li>"vi har 2 gemensamma vänner"</li>
+            <li>"gissa vem"</li>
+          </ul>
+          <p><b>Säg bara vem du är 😩</b></p>
+        </div>
+      </section>
+
+      <section>
+        <h2><img src="../images/check.svg" alt=""> Så här</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="../images/cuddy.jpg" alt="">
+            <div>
+              <b>Cuddy</b>
+              <small>har skickat en vänförfrågan</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>hej det är cuddy från jobbet, det här är mitt nya konto</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>åh hej!</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>var är house?</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>på mitt kontor, han säljer teckningar</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>han har en patient som väntar</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>japp, han ritar av patienten</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>säg att jag är på väg</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>Ett meddelande, så vet jag vem det är och varför jag blir tillagd. Vi kunde börja prata om House direkt.</p>
+          <p>Det behöver inte vara märkvärdigt:</p>
+          <ul class="good">
+            <li>"hej det är sam, vi läste kemi ihop"</li>
+            <li>"foreman gav mig ditt användarnamn"</li>
+            <li>"vi träffades på den där servern, du verkade trevlig"</li>
+            <li>"vi spelade igår kväll, jag dog hela tiden"</li>
+          </ul>
+          <p><b>Mer än så behövs inte 🎉</b></p>
+        </div>
+      </section>
+
+      <section class="try">
+        <h2><img src="../images/pencil.svg" alt=""> Testa själv</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="avatar" id="avatar">?</span>
+            <div>
+              <b id="sender">Ingen aning vem</b>
+              <small id="status">har skickat en vänförfrågan</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them" id="sent" hidden><span class="avatar" id="sent-avatar"></span><p id="message"></p></div>
+            <div class="me">
+              <img class="avatar" src="../images/wilson.jpg" alt="Wilson:">
+              <p id="reply" role="status">hej, känner jag dig?</p>
+              <p class="typing" id="typing" aria-hidden="true" hidden><i></i><i></i><i></i></p>
+            </div>
+          </div>
+          <form id="form">
+            <label>
+              Ditt namn
+              <input id="name" placeholder="Sam" autocomplete="off" maxlength="40" required>
+            </label>
+            <label>
+              Hur vi känner varandra
+              <input id="how" placeholder="vi läste kemi ihop" autocomplete="off" maxlength="90" required>
+            </label>
+            <button>Kopiera meddelandet</button>
+          </form>
+        </div>
+
+        <div class="notes">
+          <p>Säg det direkt så kan jag lägga till dig när jag ser det, även om du hunnit somna.</p>
+          <p>Går det inte att bifoga ett meddelande? Skicka det direkt efteråt, eller be en gemensam vän berätta att det är du.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <nav class="languages" aria-label="Language">
+        <a href="../" lang="en" hreflang="en">English</a>
+        <a href="../sv/" lang="sv" hreflang="sv" aria-current="page">Svenska</a>
+        <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
+        <a href="../fi/" lang="fi" hreflang="fi">Suomi</a>
+        <a href="../pl/" lang="pl" hreflang="pl">Polski</a>
+        <a href="../cy/" lang="cy" hreflang="cy">Cymraeg</a>
+        <a href="../ga/" lang="ga" hreflang="ga">Gaeilge</a>
+      </nav>
+      <span>Starkt inspirerad av <a href="https://www.nohello.net/en/">nohello.net</a></span>
+      <a href="https://github.com/jinbao4/nofriendre.quest">GitHub</a>
+    </footer>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script type="application/json" id="strings">
+{
+  "friends": "ni är vänner nu",
+  "itsMe": "hej, det är {name}",
+  "both": "åh hej {name}, hur är läget?",
+  "nameOnly": "hej, hur känner vi varandra?",
+  "howOnly": "okej, men vem är det här?",
+  "copied": "Kopierat, skicka det nu 👋",
+  "failed": "Det gick inte att kopiera. Texten är markerad, så kopiera den själv",
+  "ignoredOne": "Ignorerade vänförfrågningar: {n}",
+  "ignored": "Ignorerade vänförfrågningar: {n}",
+  "p1": "Det blir $60",
+  "p2": "Käppen kostar $20 extra",
+  "p3": "House säger inga återbetalningar",
+  "p4": "Nu är du uppe i $140"
+}
+    </script>
+  </body>
+</html>

@@ -1,4 +1,8 @@
 const $ = (id) => document.getElementById(id);
+const strings = JSON.parse($("strings").textContent);
+const unknown = $("sender").textContent;
+const requested = $("status").textContent;
+const fill = (text, key, value) => text.replace(`{${key}}`, () => value);
 
 // Toast
 
@@ -14,13 +18,14 @@ function showToast(text) {
 // Try it out
 
 let reply = $("reply").textContent;
+const greeting = reply;
 let replyTimer;
 
 function getReply(name, how) {
-  if (name && how) return `oh hey ${name} how's it hanging?`;
-  if (name) return "hey, how do we know each other?";
-  if (how) return "ok but who is this?";
-  return "hey, do i know you?";
+  if (name && how) return fill(strings.both, "name", name);
+  if (name) return strings.nameOnly;
+  if (how) return strings.howOnly;
+  return greeting;
 }
 
 function sendReply(text, isFriend) {
@@ -35,7 +40,7 @@ function sendReply(text, isFriend) {
     $("typing").hidden = true;
     $("reply").hidden = false;
     $("reply").textContent = text;
-    $("status").textContent = isFriend ? "you're friends now" : "sent you a friend request";
+    $("status").textContent = isFriend ? strings.friends : requested;
     $("status").classList.toggle("friend", isFriend);
   }, 800);
 }
@@ -45,10 +50,10 @@ function updateChat() {
   const how = $("how").value.trim();
   const initial = name ? [...name][0].toUpperCase() : "?";
 
-  $("sender").textContent = name || "No idea who";
+  $("sender").textContent = name || unknown;
   $("avatar").textContent = initial;
   $("sent-avatar").textContent = initial;
-  $("message").textContent = [name && `hey, it's ${name}`, how].filter(Boolean).join(", ");
+  $("message").textContent = [name && fill(strings.itsMe, "name", name), how].filter(Boolean).join(", ");
   $("sent").hidden = !name && !how;
 
   sendReply(getReply(name, how), Boolean(name && how));
@@ -60,10 +65,10 @@ $("form").addEventListener("submit", async (event) => {
   event.preventDefault();
   try {
     await navigator.clipboard.writeText($("message").textContent);
-    showToast("Copied, now go send it 👋");
+    showToast(strings.copied);
   } catch {
     getSelection().selectAllChildren($("message"));
-    showToast("Couldn't copy it. It's selected, so copy it yourself");
+    showToast(strings.failed);
   }
 });
 
@@ -92,7 +97,7 @@ function addRequest() {
 $("badge").addEventListener("click", () => {
   if (requests === 0) return;
 
-  showToast(`Ignored ${$("badge").textContent} friend request${requests === 1 ? "" : "s"}`);
+  showToast(fill(requests === 1 ? strings.ignoredOne : strings.ignored, "n", $("badge").textContent));
   $("badge").classList.add("ignored");
   requests = 0;
 
@@ -102,7 +107,7 @@ $("badge").addEventListener("click", () => {
 
 // House's drawing
 
-const prices = ["That'll be $60", "The cane is $20 extra", "House says no refunds", "You're at $140 now"];
+const prices = [strings.p1, strings.p2, strings.p3, strings.p4];
 let clicks = 0;
 
 $("drawing").addEventListener("click", () => {
@@ -113,7 +118,7 @@ $("drawing").addEventListener("click", () => {
 // Console
 
 // the art is the first comment in index.html
-const art = [...document.head.childNodes].find((node) => node.nodeType === Node.COMMENT_NODE).data;
+const art = [...document.head.childNodes].find((node) => node.nodeType === Node.COMMENT_NODE)?.data ?? "";
 const colors = [];
 
 // every pixel in the art is 2x2 characters, the console only needs one of them

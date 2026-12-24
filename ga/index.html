@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ga">
+  <head>
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>nofriendre.quest</title>
+    <meta name="description" content="Ní féidir liom a rá cé thú ó ainm úsáideora. Inis dom é 🙏">
+    <meta name="theme-color" content="#f6f7f9">
+
+    <meta property="og:title" content="Gan iarratais chairdis randamacha">
+    <meta property="og:description" content="Ní féidir liom a rá cé thú ó ainm úsáideora. Inis dom é 🙏">
+    <meta property="og:url" content="https://nofriendre.quest/ga/">
+    <meta property="og:image" content="https://nofriendre.quest/images/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        Gan iarratais chairdis
+        <span class="randamacha">randamacha<button type="button" class="badge" id="badge" aria-label="Déan neamhaird de gach iarratas">1</button></span>
+      </h1>
+      <p>Ní féidir liom a rá cé thú ó ainm úsáideora. Inis dom é 🙏</p>
+    </header>
+
+    <main>
+      <section>
+        <h2><img src="../images/cross.svg" alt=""> Ní mar seo</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="../images/house.jpg" alt="">
+            <div>
+              <b>House</b>
+              <small>a sheol iarratas cairdis chugat</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>haigh, an bhfuil aithne agam ort?</p></div>
+            <p class="later">3 lá ina dhiaidh sin</p>
+            <div class="them"><img class="avatar" src="../images/house.jpg" alt="House:"><p>haigh! conas atá do lá ag dul?</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>go maith, cé atá ann?</p></div>
+            <div class="them"><img class="avatar" src="../images/house.jpg" alt="House:"><p>is ealaíontóir mé agus tá mé ag glacadh coimisiúin, gan ach $60</p></div>
+            <div class="them">
+              <img class="avatar" src="../images/house.jpg" alt="House:">
+              <button type="button" class="drawing" id="drawing"><img src="../images/drawing.svg" alt="Fíor mhaide a tarraingíodh go dona, le bata siúil"></button>
+            </div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>níl, go raibh maith agat</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>Trí lá, agus ní raibh uaidh ach líníocht a dhíol liom. Dá ndéarfadh sé é sin ag an tús, d'fhéadfainn diúltú an chéad lá.</p>
+          <p>An rud céanna le:</p>
+          <ul class="bad">
+            <li>"haigh"</li>
+            <li>"glac leis"</li>
+            <li>"tá 2 chara i gcoiteann againn"</li>
+            <li>"tomhais cé"</li>
+          </ul>
+          <p><b>Inis dom cé thú 😩</b></p>
+        </div>
+      </section>
+
+      <section>
+        <h2><img src="../images/check.svg" alt=""> Mar seo</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="../images/cuddy.jpg" alt="">
+            <div>
+              <b>Cuddy</b>
+              <small>a sheol iarratas cairdis chugat</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>haigh, cuddy ón obair anseo, seo mo chuntas nua</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>ó haigh!</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>cá bhfuil house?</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>i m'oifig, ag díol líníochtaí</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>tá othar ag fanacht leis</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>sea, tá sé ag tarraingt an othair</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>abair leis go bhfuil mé ar an mbealach</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>Teachtaireacht amháin, agus tá a fhios agam cé atá ann agus cén fáth. Thosaíomar ag caint faoi House láithreach.</p>
+          <p>Ní gá é a bheith galánta:</p>
+          <ul class="good">
+            <li>"haigh, sam anseo, bhíomar sa rang ceimice le chéile"</li>
+            <li>"thug foreman d'ainm úsáideora dom"</li>
+            <li>"bhuaileamar le chéile ar an bhfreastalaí sin, bhí tú an-deas"</li>
+            <li>"d'imríomar aréir, bhí mé ag fáil bháis an t-am ar fad"</li>
+          </ul>
+          <p><b>Sin a bhfuil ag teastáil 🎉</b></p>
+        </div>
+      </section>
+
+      <section class="try">
+        <h2><img src="../images/pencil.svg" alt=""> Bain triail as</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="avatar" id="avatar">?</span>
+            <div>
+              <b id="sender">Níl a fhios cé</b>
+              <small id="status">a sheol iarratas cairdis chugat</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them" id="sent" hidden><span class="avatar" id="sent-avatar"></span><p id="message"></p></div>
+            <div class="me">
+              <img class="avatar" src="../images/wilson.jpg" alt="Wilson:">
+              <p id="reply" role="status">haigh, an bhfuil aithne agam ort?</p>
+              <p class="typing" id="typing" aria-hidden="true" hidden><i></i><i></i><i></i></p>
+            </div>
+          </div>
+          <form id="form">
+            <label>
+              D'ainm
+              <input id="name" placeholder="Sam" autocomplete="off" maxlength="40" required>
+            </label>
+            <label>
+              Cén t-eolas atá againn ar a chéile
+              <input id="how" placeholder="bhíomar sa rang ceimice le chéile" autocomplete="off" maxlength="90" required>
+            </label>
+            <button>Cóipeáil an teachtaireacht</button>
+          </form>
+        </div>
+
+        <div class="notes">
+          <p>Abair ag an tús é agus is féidir liom thú a chur leis nuair a fheicim é, fiú má tá tú i do chodladh faoin am sin.</p>
+          <p>Ní féidir teachtaireacht a chur leis an iarratas? Seol díreach ina dhiaidh í, nó iarr ar chara linn beirt a rá gur tusa atá ann.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <nav class="languages" aria-label="Language">
+        <a href="../" lang="en" hreflang="en">English</a>
+        <a href="../sv/" lang="sv" hreflang="sv">Svenska</a>
+        <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
+        <a href="../fi/" lang="fi" hreflang="fi">Suomi</a>
+        <a href="../pl/" lang="pl" hreflang="pl">Polski</a>
+        <a href="../cy/" lang="cy" hreflang="cy">Cymraeg</a>
+        <a href="../ga/" lang="ga" hreflang="ga" aria-current="page">Gaeilge</a>
+      </nav>
+      <span>Spreagtha go mór ag <a href="https://www.nohello.net/en/">nohello.net</a></span>
+      <a href="https://github.com/jinbao4/nofriendre.quest">GitHub</a>
+    </footer>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script type="application/json" id="strings">
+{
+  "friends": "is cairde sibh anois",
+  "itsMe": "haigh, {name} anseo",
+  "both": "ó haigh {name}, cén chaoi a bhfuil tú?",
+  "nameOnly": "haigh, cá bhfuair muid aithne ar a chéile?",
+  "howOnly": "ceart go leor, ach cé atá ann?",
+  "copied": "Cóipeáilte, seol anois é 👋",
+  "failed": "Níorbh fhéidir é a chóipeáil. Tá sé roghnaithe, cóipeáil féin é",
+  "ignoredOne": "Iarratais a ndearnadh neamhaird díobh: {n}",
+  "ignored": "Iarratais a ndearnadh neamhaird díobh: {n}",
+  "p1": "Sin $60",
+  "p2": "$20 breise ar an mbata siúil",
+  "p3": "Deir House nach dtugtar airgead ar ais",
+  "p4": "Tá tú suas le $140 anois"
+}
+    </script>
+  </body>
+</html>

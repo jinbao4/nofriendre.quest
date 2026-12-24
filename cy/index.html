@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="cy">
+  <head>
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>nofriendre.quest</title>
+    <meta name="description" content="Alla i ddim dweud pwy wyt ti o enw defnyddiwr. Dwed wrtha i 🙏">
+    <meta name="theme-color" content="#f6f7f9">
+
+    <meta property="og:title" content="Dim ceisiadau ffrind ar hap">
+    <meta property="og:description" content="Alla i ddim dweud pwy wyt ti o enw defnyddiwr. Dwed wrtha i 🙏">
+    <meta property="og:url" content="https://nofriendre.quest/cy/">
+    <meta property="og:image" content="https://nofriendre.quest/images/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        Dim ceisiadau ffrind
+        <span class="ar hap">ar hap<button type="button" class="badge" id="badge" aria-label="Anwybyddu pob cais ffrind">1</button></span>
+      </h1>
+      <p>Alla i ddim dweud pwy wyt ti o enw defnyddiwr. Dwed wrtha i 🙏</p>
+    </header>
+
+    <main>
+      <section>
+        <h2><img src="../images/cross.svg" alt=""> Nid fel hyn</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="../images/house.jpg" alt="">
+            <div>
+              <b>House</b>
+              <small>wedi anfon cais ffrind atat ti</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>haia, ydw i'n dy nabod di?</p></div>
+            <p class="later">3 diwrnod yn ddiweddarach</p>
+            <div class="them"><img class="avatar" src="../images/house.jpg" alt="House:"><p>haia! sut mae dy ddiwrnod di?</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>da diolch, pwy sy 'na?</p></div>
+            <div class="them"><img class="avatar" src="../images/house.jpg" alt="House:"><p>artist dw i ac rwy'n derbyn comisiynau, dim ond $60</p></div>
+            <div class="them">
+              <img class="avatar" src="../images/house.jpg" alt="House:">
+              <button type="button" class="drawing" id="drawing"><img src="../images/drawing.svg" alt="Dyn ffon wedi'i dynnu'n wael, gyda ffon gerdded"></button>
+            </div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>dim diolch</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>Tri diwrnod, a dim ond eisiau gwerthu llun oedd o. Petai wedi dweud ar y dechrau, gallwn i fod wedi gwrthod ar y diwrnod cyntaf.</p>
+          <p>Mae'r un peth yn wir am:</p>
+          <ul class="bad">
+            <li>"haia"</li>
+            <li>"derbyn"</li>
+            <li>"mae gynnon ni 2 ffrind cyffredin"</li>
+            <li>"dyfala pwy"</li>
+          </ul>
+          <p><b>Dwed pwy wyt ti 😩</b></p>
+        </div>
+      </section>
+
+      <section>
+        <h2><img src="../images/check.svg" alt=""> Fel hyn</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="../images/cuddy.jpg" alt="">
+            <div>
+              <b>Cuddy</b>
+              <small>wedi anfon cais ffrind atat ti</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>haia, cuddy o'r gwaith sy 'ma, dyma fy nghyfri newydd</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>o, haia!</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>lle mae house?</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>yn fy swyddfa, yn gwerthu lluniau</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>mae claf yn aros amdano</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>ia, mae o'n tynnu llun y claf</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>dwed wrtho mod i ar y ffordd</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>Un neges, a dw i'n gwybod pwy sy 'na a pham. Aethon ni'n syth i siarad am House.</p>
+          <p>Does dim rhaid iddo fod yn ffansi:</p>
+          <ul class="good">
+            <li>"haia, sam sy 'ma, roedden ni yn yr un dosbarth cemeg"</li>
+            <li>"foreman roddodd dy enw defnyddiwr i mi"</li>
+            <li>"naethon ni gwrdd ar y gweinydd 'na, oeddat ti'n glên"</li>
+            <li>"naethon ni chwarae neithiwr, o'n i'n marw o hyd"</li>
+          </ul>
+          <p><b>Dyna'r cwbl sydd ei angen 🎉</b></p>
+        </div>
+      </section>
+
+      <section class="try">
+        <h2><img src="../images/pencil.svg" alt=""> Rho gynnig arni</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="avatar" id="avatar">?</span>
+            <div>
+              <b id="sender">Dim syniad pwy</b>
+              <small id="status">wedi anfon cais ffrind atat ti</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them" id="sent" hidden><span class="avatar" id="sent-avatar"></span><p id="message"></p></div>
+            <div class="me">
+              <img class="avatar" src="../images/wilson.jpg" alt="Wilson:">
+              <p id="reply" role="status">haia, ydw i'n dy nabod di?</p>
+              <p class="typing" id="typing" aria-hidden="true" hidden><i></i><i></i><i></i></p>
+            </div>
+          </div>
+          <form id="form">
+            <label>
+              Dy enw
+              <input id="name" placeholder="Sam" autocomplete="off" maxlength="40" required>
+            </label>
+            <label>
+              Sut 'dan ni'n nabod ein gilydd
+              <input id="how" placeholder="roedden ni yn yr un dosbarth cemeg" autocomplete="off" maxlength="90" required>
+            </label>
+            <button>Copïo'r neges</button>
+          </form>
+        </div>
+
+        <div class="notes">
+          <p>Dwed hynny o'r dechrau a galla i dy ychwanegu pan wela i o, hyd yn oed os wyt ti'n cysgu erbyn hynny.</p>
+          <p>Methu ychwanegu neges at y cais? Anfon hi'n syth wedyn, neu gofyn i ffrind cyffredin ddweud mai ti sy 'na.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <nav class="languages" aria-label="Language">
+        <a href="../" lang="en" hreflang="en">English</a>
+        <a href="../sv/" lang="sv" hreflang="sv">Svenska</a>
+        <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
+        <a href="../fi/" lang="fi" hreflang="fi">Suomi</a>
+        <a href="../pl/" lang="pl" hreflang="pl">Polski</a>
+        <a href="../cy/" lang="cy" hreflang="cy" aria-current="page">Cymraeg</a>
+        <a href="../ga/" lang="ga" hreflang="ga">Gaeilge</a>
+      </nav>
+      <span>Wedi'i ysbrydoli'n fawr gan <a href="https://www.nohello.net/en/">nohello.net</a></span>
+      <a href="https://github.com/jinbao4/nofriendre.quest">GitHub</a>
+    </footer>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script type="application/json" id="strings">
+{
+  "friends": "'dach chi'n ffrindiau rŵan",
+  "itsMe": "haia, {name} sy 'ma",
+  "both": "o haia {name}, sut mae'n mynd?",
+  "nameOnly": "haia, sut 'dan ni'n nabod ein gilydd?",
+  "howOnly": "iawn, ond pwy sy 'na?",
+  "copied": "Wedi copïo, anfon hi rŵan 👋",
+  "failed": "Methu copïo. Mae'r testun wedi'i ddewis, felly copïa fo dy hun",
+  "ignoredOne": "Ceisiadau ffrind wedi'u hanwybyddu: {n}",
+  "ignored": "Ceisiadau ffrind wedi'u hanwybyddu: {n}",
+  "p1": "$60 os gwelwch yn dda",
+  "p2": "Mae'r ffon gerdded yn $20 ychwanegol",
+  "p3": "Dim ad-daliadau, medd House",
+  "p4": "Ti fyny i $140 rŵan"
+}
+    </script>
+  </body>
+</html>

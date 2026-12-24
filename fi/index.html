@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fi">
+  <head>
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>nofriendre.quest</title>
+    <meta name="description" content="En tiedä käyttäjänimestä, kuka olet. Kerro vain 🙏">
+    <meta name="theme-color" content="#f6f7f9">
+
+    <meta property="og:title" content="Ei satunnaisia kaveripyyntöjä">
+    <meta property="og:description" content="En tiedä käyttäjänimestä, kuka olet. Kerro vain 🙏">
+    <meta property="og:url" content="https://nofriendre.quest/fi/">
+    <meta property="og:image" content="https://nofriendre.quest/images/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        Ei satunnaisia
+        <span class="kaveripyyntöjä">kaveripyyntöjä<button type="button" class="badge" id="badge" aria-label="Ohita kaikki kaveripyynnöt">1</button></span>
+      </h1>
+      <p>En tiedä käyttäjänimestä, kuka olet. Kerro vain 🙏</p>
+    </header>
+
+    <main>
+      <section>
+        <h2><img src="../images/cross.svg" alt=""> Ei näin</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="../images/house.jpg" alt="">
+            <div>
+              <b>House</b>
+              <small>lähetti sinulle kaveripyynnön</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>moi, tunnenko mä sut?</p></div>
+            <p class="later">3 päivää myöhemmin</p>
+            <div class="them"><img class="avatar" src="../images/house.jpg" alt="House:"><p>moi! miten päivä menee?</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>hyvin kiitos, kuka siellä?</p></div>
+            <div class="them"><img class="avatar" src="../images/house.jpg" alt="House:"><p>oon taiteilija ja otan tilauksia, vain $60</p></div>
+            <div class="them">
+              <img class="avatar" src="../images/house.jpg" alt="House:">
+              <button type="button" class="drawing" id="drawing"><img src="../images/drawing.svg" alt="Huonosti piirretty tikku-ukko, jolla on keppi"></button>
+            </div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>ei tarvii, kiitos</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>Kolme päivää, ja hän halusi vain myydä piirustuksen. Jos hän olisi sanonut sen heti, olisin voinut kieltäytyä ensimmäisenä päivänä.</p>
+          <p>Sama koskee näitä:</p>
+          <ul class="bad">
+            <li>"moi"</li>
+            <li>"hyväksy"</li>
+            <li>"meillä on 2 yhteistä kaveria"</li>
+            <li>"arvaa kuka"</li>
+          </ul>
+          <p><b>Kerro vain, kuka olet 😩</b></p>
+        </div>
+      </section>
+
+      <section>
+        <h2><img src="../images/check.svg" alt=""> Näin</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <img class="avatar" src="../images/cuddy.jpg" alt="">
+            <div>
+              <b>Cuddy</b>
+              <small>lähetti sinulle kaveripyynnön</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>moi, cuddy töistä tässä, tää on mun uus tili</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>ai moi!</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>missä house on?</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>mun työhuoneessa myymässä piirustuksia</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>potilas odottaa häntä</p></div>
+            <div class="me"><img class="avatar" src="../images/wilson.jpg" alt="Wilson:"><p>joo, hän piirtää sitä potilasta</p></div>
+            <div class="them"><img class="avatar" src="../images/cuddy.jpg" alt="Cuddy:"><p>sano että oon tulossa</p></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>Yksi viesti, ja tiedän kuka hän on ja miksi hän lisää minut. Pääsimme heti puhumaan Housesta.</p>
+          <p>Ei tarvitse olla hienoa:</p>
+          <ul class="good">
+            <li>"moi, sam tässä, oltiin samalla kemian kurssilla"</li>
+            <li>"sain sun käyttäjänimen foremanilta"</li>
+            <li>"tavattiin siellä yhdellä serverillä, vaikutit mukavalta"</li>
+            <li>"pelattiin eilen illalla, mä kuolin koko ajan"</li>
+          </ul>
+          <p><b>Muuta ei tarvita 🎉</b></p>
+        </div>
+      </section>
+
+      <section class="try">
+        <h2><img src="../images/pencil.svg" alt=""> Kokeile itse</h2>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="avatar" id="avatar">?</span>
+            <div>
+              <b id="sender">Ei hajuakaan kuka</b>
+              <small id="status">lähetti sinulle kaveripyynnön</small>
+            </div>
+          </div>
+          <div class="messages">
+            <div class="them" id="sent" hidden><span class="avatar" id="sent-avatar"></span><p id="message"></p></div>
+            <div class="me">
+              <img class="avatar" src="../images/wilson.jpg" alt="Wilson:">
+              <p id="reply" role="status">moi, tunnenko mä sut?</p>
+              <p class="typing" id="typing" aria-hidden="true" hidden><i></i><i></i><i></i></p>
+            </div>
+          </div>
+          <form id="form">
+            <label>
+              Nimesi
+              <input id="name" placeholder="Sam" autocomplete="off" maxlength="40" required>
+            </label>
+            <label>
+              Mistä tunnemme
+              <input id="how" placeholder="oltiin samalla kemian kurssilla" autocomplete="off" maxlength="90" required>
+            </label>
+            <button>Kopioi viesti</button>
+          </form>
+        </div>
+
+        <div class="notes">
+          <p>Kerro se heti, niin voin lisätä sinut kun huomaan pyynnön, vaikka olisit jo nukkumassa.</p>
+          <p>Etkö voi liittää viestiä pyyntöön? Lähetä se heti perään tai pyydä yhteistä kaveria kertomaan, että se olet sinä.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <nav class="languages" aria-label="Language">
+        <a href="../" lang="en" hreflang="en">English</a>
+        <a href="../sv/" lang="sv" hreflang="sv">Svenska</a>
+        <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
+        <a href="../fi/" lang="fi" hreflang="fi" aria-current="page">Suomi</a>
+        <a href="../pl/" lang="pl" hreflang="pl">Polski</a>
+        <a href="../cy/" lang="cy" hreflang="cy">Cymraeg</a>
+        <a href="../ga/" lang="ga" hreflang="ga">Gaeilge</a>
+      </nav>
+      <span>Vahvasti innoittajana <a href="https://www.nohello.net/en/">nohello.net</a></span>
+      <a href="https://github.com/jinbao4/nofriendre.quest">GitHub</a>
+    </footer>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script type="application/json" id="strings">
+{
+  "friends": "olette nyt kavereita",
+  "itsMe": "moi, {name} tässä",
+  "both": "ai moi {name}, mitä kuuluu?",
+  "nameOnly": "moi, mistä me tunnetaan?",
+  "howOnly": "ok, mutta kuka siellä on?",
+  "copied": "Kopioitu, lähetä nyt 👋",
+  "failed": "Kopiointi ei onnistunut. Teksti on valittuna, joten kopioi se itse",
+  "ignoredOne": "Ohitetut kaveripyynnöt: {n}",
+  "ignored": "Ohitetut kaveripyynnöt: {n}",
+  "p1": "Se tekee $60",
+  "p2": "Keppi maksaa $20 lisää",
+  "p3": "House ei palauta rahoja",
+  "p4": "Lasku on nyt $140"
+}
+    </script>
+  </body>
+</html>
