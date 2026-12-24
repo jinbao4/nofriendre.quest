@@ -1,6 +1,6 @@
 # nofriendre.quest
 
-A page to send people who add you and never say who they are. Like [nohello.net](https://www.nohello.net/en/), but for friend requests.
+Please stop sending me random friend requests. Like [nohello.net](https://www.nohello.net/en/), but for friend requests.
 
 ![No random friend requests](images/preview.png)
 
